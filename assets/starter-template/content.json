@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27T15:25:11.778Z",
+  "site": {
+    "title": "沈砚 / SHEN YAN — Personal Archive",
+    "description": "一份以点阵排版、工业信息带和方向性切屏为核心的个人简介模板。",
+    "nameCn": "沈砚",
+    "nameEnFirst": "SHEN",
+    "nameEnSecond": "YAN",
+    "brandCn": "沈砚",
+    "brandEn": "SHEN YAN",
+    "topLabel": "[ PERSONAL_ARCHIVE / 2026 ]",
+    "topCenter": "DESIGN × CODE × DIRECTION",
+    "topLocation": "SHANGHAI, CN",
+    "timezone": "+08:00",
+    "email": "hello@shenyan.design",
+    "status": "ONLINE",
+    "edition": "ARCHIVE / EDITION 1.0",
+    "year": "2026"
+  },
+  "nav": [
+    {
+      "label": "概览"
+    },
+    {
+      "label": "关于"
+    },
+    {
+      "label": "能力"
+    },
+    {
+      "label": "经历"
+    },
+    {
+      "label": "文章"
+    },
+    {
+      "label": "联系"
+    }
+  ],
+  "hero": {
+    "kicker": "PROFILE // 001",
+    "availability": "OPEN TO WORK",
+    "role": "跨学科设计 / 创意开发",
+    "sloganFirst": "把模糊的灵感",
+    "sloganSecond": "推进到",
+    "sloganAccent": "现实。",
+    "primaryAction": "进入档案",
+    "secondaryAction": "发起合作",
+    "dotWord": "CREATE",
+    "badgeLabel": "AVAILABLE",
+    "badgeYear": "2026",
+    "badgeNote": "FOR SELECTED PROJECTS",
+    "calloutTitle": "PRODUCT MINDSET",
+    "calloutSubtitle": "ENGINEERING CRAFT",
+    "marquee": [
+      "INTERFACE DESIGN",
+      "CREATIVE DEVELOPMENT",
+      "BRAND EXPERIENCE",
+      "MOTION SYSTEM"
+    ]
+  },
+  "profile": {
+    "kicker": "[ IDENTITY / ABOUT ]",
+    "title": "关于我",
+    "note": "档案编号 SY-001\n最后校准 2026.11",
+    "dotWord": "ABOUT",
+    "spec": [
+      {
+        "label": "BASE",
+        "value": "SHANGHAI"
+      },
+      {
+        "label": "ROLE",
+        "value": "DESIGNER + DEV"
+      },
+      {
+        "label": "STATUS",
+        "value": "AVAILABLE"
+      }
+    ],
+    "leadLineOne": "我在设计与代码之间工作，",
+    "leadLineTwo": "把复杂的问题整理成清晰、有辨识度的体验。",
+    "highlightWords": [
+      "设计",
+      "代码"
+    ],
+    "body": "六年的产品与品牌经验，让我习惯从策略、视觉到前端实现完整推进一个想法。我喜欢有观点的排版、精确的动效，以及能够在细节里被感知的系统。",
+    "stats": [
+      {
+        "value": "06",
+        "label": "年跨学科经验"
+      },
+      {
+        "value": "28",
+        "label": "个落地项目"
+      },
+      {
+        "value": "04",
+        "label": "个长期合作品牌"
+      }
+    ],
+    "manifestoLabel": "MANIFESTO / 01",
+    "manifesto": "好的界面不需要解释自己。让信息自然抵达，让行动显得理所当然。"
+  },
+  "skills": {
+    "kicker": "[ CAPABILITY MATRIX ]",
+    "title": "核心能力",
+    "note": "跨职能协作\n从 0 到 1 的交付能力",
+    "items": [
+      {
+        "number": "01",
+        "title": "界面设计",
+        "subtitle": "INTERFACE DESIGN",
+        "description": "视觉系统、复杂产品界面、设计规范与可访问性。",
+        "value": "94"
+      },
+      {
+        "number": "02",
+        "title": "创意开发",
+        "subtitle": "CREATIVE DEVELOPMENT",
+        "description": "WebGL、Canvas、滚动叙事与高完成度前端动效。",
+        "value": "89"
+      },
+      {
+        "number": "03",
+        "title": "产品思维",
+        "subtitle": "PRODUCT THINKING",
+        "description": "需求拆解、信息架构、原型验证与体验度量。",
+        "value": "87"
+      },
+      {
+        "number": "04",
+        "title": "品牌叙事",
+        "subtitle": "BRAND & MOTION",
+        "description": "品牌世界观、线上线下延展与动态视觉语言。",
+        "value": "91"
+      }
+    ],
+    "radarTitle": "CAPABILITY SCAN",
+    "radarMeta": "LIVE / 026",
+    "radarScore": "90",
+    "radarScoreLabel": "OVERALL",
+    "radarLegend": [
+      "DESIGN",
+      "CODE",
+      "PRODUCT",
+      "MOTION"
+    ],
+    "ticker": [
+      "STRATEGY",
+      "DESIGN",
+      "PROTOTYPE",
+      "SHIP"
+    ]
+  },
+  "experience": {
+    "kicker": "[ TRAJECTORY / LOG ]",
+    "title": "工作轨迹",
+    "note": "每一次转向\n都指向更完整的表达",
+    "orbitYear": "26",
+    "orbitLabel": "SIGNAL\nTRAJECTORY",
+    "orbitNodes": [
+      "2021",
+      "2023",
+      "2026"
+    ],
+    "items": [
+      {
+        "year": "2023 — NOW",
+        "title": "独立设计师 / 创意开发",
+        "description": "为科技、文化和生活方式团队打造品牌数字体验与产品界面。",
+        "index": "03"
+      },
+      {
+        "year": "2021 — 2023",
+        "title": "高级产品设计师",
+        "description": "负责多端产品体验从策略到落地的完整设计流程，建立跨团队设计系统。",
+        "index": "02"
+      },
+      {
+        "year": "2019 — 2021",
+        "title": "视觉设计师",
+        "description": "参与品牌视觉、数字营销与交互原型设计，开始探索代码驱动的视觉表达。",
+        "index": "01"
+      }
+    ],
+    "footerLeft": "CAREER LOG / 2019—2026",
+    "footerRight": "KEEP MOVING"
+  },
+  "work": {
+    "kicker": "[ WRITING / NOTES ]",
+    "title": "精选文章",
+    "note": "观察 / 方法 / 实践\n持续更新",
+    "detailLink": "阅读全文",
+    "articles": [
+      {
+        "title": "设计系统不是组件清单",
+        "category": "DESIGN SYSTEM",
+        "date": "2026.11",
+        "summary": "真正有效的设计系统，不止是按钮和组件，而是一套让团队持续做出一致决策的共同语言。",
+        "dotWord": "SYSTEM",
+        "tags": [
+          "SYSTEM",
+          "PRODUCT",
+          "METHOD"
+        ],
+        "caption": "DESIGN SYSTEMS",
+        "url": "#contact"
+      },
+      {
+        "title": "让滚动成为叙事",
+        "category": "MOTION & UX",
+        "date": "2026.09",
+        "summary": "滚动不是进度条，而是节奏。好的页面动效应该帮助理解内容，而不是要求用户等待它表演。",
+        "dotWord": "MOTION",
+        "tags": [
+          "MOTION",
+          "INTERACTION",
+          "RHYTHM"
+        ],
+        "caption": "MOTION PRACTICE",
+        "url": "#contact"
+      },
+      {
+        "title": "建立个人表达系统",
+        "category": "CREATIVE PRACTICE",
+        "date": "2026.07",
+        "summary": "把作品、方法与观点放进同一个可持续更新的档案，比单纯陈列项目更容易形成长期识别度。",
+        "dotWord": "METHOD",
+        "tags": [
+          "WRITING",
+          "IDENTITY",
+          "PRACTICE"
+        ],
+        "caption": "PERSONAL PRACTICE",
+        "url": "#contact"
+      }
+    ]
+  },
+  "contact": {
+    "topLabel": "[ CONTACT / 006 ]",
+    "endLabel": "END OF FILE",
+    "kicker": "有一个值得被认真实现的想法？",
+    "titleLineOne": "LET'S",
+    "titleLineTwo": "MAKE",
+    "titleLineThree": "IT REAL.",
+    "highlightLine": "2",
+    "dotWord": "MAKE",
+    "email": "hello@shenyan.design",
+    "copyLabel": "复制邮箱",
+    "socials": [
+      {
+        "label": "BEHANCE",
+        "url": "#home"
+      },
+      {
+        "label": "DRIBBBLE",
+        "url": "#home"
+      },
+      {
+        "label": "LINKEDIN",
+        "url": "#home"
+      }
+    ],
+    "copyright": "© 2026 SHEN YAN",
+    "footerNote": "DESIGNED WITH INTENT"
+  },
+  "appearance": {
+    "accent": "#fff200",
+    "paper": "#f3f0e6",
+    "ink": "#111312",
+    "night": "#11161f"
+  }
+}

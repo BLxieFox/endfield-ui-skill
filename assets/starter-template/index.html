@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="一份带有终末地式工业科幻视觉语言的个人简介模板。"
+    />
+    <title>沈砚 / SHEN YAN — Personal Archive</title>
+    <link rel="preload" href="./assets/fonts/roboto-black.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="is-loading" data-theme="paper">
+    <canvas id="dot-field" class="dot-field" aria-hidden="true"></canvas>
+    <div class="paper-noise" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__ring"></span>
+      <span class="cursor__dot"></span>
+      <span class="cursor__cross cursor__cross--x"></span>
+      <span class="cursor__cross cursor__cross--y"></span>
+      <span class="cursor__label">VIEW</span>
+    </div>
+
+    <div class="loader" id="loader" aria-label="页面加载中">
+      <div class="loader__grid" aria-hidden="true"></div>
+      <div class="loader__corner loader__corner--tl">SY / 26</div>
+      <div class="loader__corner loader__corner--tr">SIGNAL ESTABLISHED</div>
+      <div class="loader__center">
+        <div class="loader__mark">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="loader__kicker">PERSONAL ARCHIVE SYSTEM</p>
+        <h2>SHEN YAN</h2>
+        <div class="loader__readout">
+          <span id="loader-status">INITIALIZING CORE</span>
+          <span id="loader-percent">000%</span>
+        </div>
+        <div class="loader__track"><i id="loader-bar"></i></div>
+      </div>
+      <div class="loader__footer">
+        <span>CREATIVE TECHNOLOGIST</span>
+        <span>31.2304° N / 121.4737° E</span>
+      </div>
+    </div>
+
+    <div class="transition" id="transition" aria-hidden="true">
+      <i class="transition__layer transition__layer--one"></i>
+      <i class="transition__layer transition__layer--two"></i>
+      <i class="transition__layer transition__layer--three"></i>
+      <span class="transition__readout">SECTOR SHIFT</span>
+    </div>
+
+    <aside class="rail" aria-label="主导航">
+      <a class="brand" href="#home" data-nav="0" aria-label="返回首页">
+        <span class="brand__mark">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span class="brand__word">沈砚<br />SHEN YAN</span>
+      </a>
+
+      <nav class="rail-nav">
+        <a class="rail-nav__item is-active" href="#home" data-nav="0" aria-current="page">
+          <span class="rail-nav__num">01</span>
+          <span class="rail-nav__icon rail-nav__icon--home"></span>
+          <span class="rail-nav__label">概览</span>
+        </a>
+        <a class="rail-nav__item" href="#profile" data-nav="1">
+          <span class="rail-nav__num">02</span>
+          <span class="rail-nav__icon rail-nav__icon--profile"></span>
+          <span class="rail-nav__label">关于</span>
+        </a>
+        <a class="rail-nav__item" href="#skills" data-nav="2">
+          <span class="rail-nav__num">03</span>
+          <span class="rail-nav__icon rail-nav__icon--skills"></span>
+          <span class="rail-nav__label">能力</span>
+        </a>
+        <a class="rail-nav__item" href="#experience" data-nav="3">
+          <span class="rail-nav__num">04</span>
+          <span class="rail-nav__icon rail-nav__icon--experience"></span>
+          <span class="rail-nav__label">经历</span>
+        </a>
+        <a class="rail-nav__item" href="#work" data-nav="4">
+          <span class="rail-nav__num">05</span>
+          <span class="rail-nav__icon rail-nav__icon--work"></span>
+          <span class="rail-nav__label">文章</span>
+        </a>
+        <a class="rail-nav__item" href="#contact" data-nav="5">
+          <span class="rail-nav__num">06</span>
+          <span class="rail-nav__icon rail-nav__icon--contact"></span>
+          <span class="rail-nav__label">联系</span>
+        </a>
+      </nav>
+
+      <div class="rail__bottom">
+        <a class="rail__mail" href="mailto:hello@shenyan.design">HELLO@SHENYAN.DESIGN</a>
+        <div class="rail__readout">
+          <span class="status-dot"></span>
+          <span>ONLINE</span>
+          <span id="clock">00:00:00</span>
+        </div>
+        <span class="rail__edition">ARCHIVE / EDITION 1.0</span>
+      </div>
+    </aside>
+
+    <header class="topline">
+      <span>[ PERSONAL_ARCHIVE / 2026 ]</span>
+      <span class="topline__center">DESIGN × CODE × DIRECTION</span>
+      <span>SHANGHAI, CN <b>+08:00</b></span>
+    </header>
+
+    <main id="stage" class="stage">
+      <section class="panel panel--hero" id="home" data-theme="paper" data-index="0">
+        <div class="coordinate coordinate--a" aria-hidden="true">31.2304 N / 121.4737 E</div>
+        <div class="coordinate coordinate--b" aria-hidden="true">SYS.REF / SY-001</div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow reveal">
+              <span>PROFILE // 001</span>
+              <span class="eyebrow__status"><i></i> OPEN TO WORK</span>
+            </div>
+            <p class="hero-role reveal">跨学科设计 / 创意开发</p>
+            <h1 class="hero-name">
+              <span class="hero-name__cn reveal">沈砚</span>
+              <span class="hero-name__en reveal">SHEN<br /><i>YAN</i></span>
+            </h1>
+            <p class="hero-statement reveal">
+              把模糊的灵感<br />
+              推进到<span>现实。</span>
+            </p>
+            <div class="hero-actions reveal">
+              <a class="button button--dark" href="#profile" data-nav="1">
+                <span>进入档案</span>
+                <i>↘</i>
+              </a>
+              <a class="button button--ghost" href="mailto:hello@shenyan.design">
+                <span>发起合作</span>
+                <i>↗</i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" data-cursor="MATRIX">
+            <canvas class="dot-title dot-title--hero" data-dot-text="CREATE" aria-hidden="true"></canvas>
+            <div class="orbit orbit--back" aria-hidden="true">
+              <span class="orbit__ring orbit__ring--outer"></span>
+              <span class="orbit__ring orbit__ring--inner"></span>
+              <span class="orbit__ticks"></span>
+              <span class="orbit__satellite"></span>
+            </div>
+            <div class="hero-badge">
+              <span>AVAILABLE</span>
+              <strong>2026</strong>
+              <small>FOR SELECTED PROJECTS</small>
+            </div>
+            <div class="hero-callout">
+              <span class="hero-callout__plus">＋</span>
+              <span>PRODUCT MINDSET<br />ENGINEERING CRAFT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-marquee" aria-hidden="true">
+            <div class="hero-marquee__track">
+              <span>INTERFACE DESIGN</span><i>✳</i><span>CREATIVE DEVELOPMENT</span><i>✳</i>
+              <span>BRAND EXPERIENCE</span><i>✳</i><span>MOTION SYSTEM</span><i>✳</i>
+              <span>INTERFACE DESIGN</span><i>✳</i><span>CREATIVE DEVELOPMENT</span><i>✳</i>
+              <span>BRAND EXPERIENCE</span><i>✳</i><span>MOTION SYSTEM</span><i>✳</i>
+            </div>
+          </div>
+          <button class="scroll-cue" type="button" data-nav="1">
+            <span>SCROLL / NEXT</span>
+            <i></i>
+          </button>
+        </div>
+      </section>
+
+      <section class="panel panel--profile" id="profile" data-theme="dark" data-index="1">
+        <div class="section-index" aria-hidden="true">01</div>
+        <div class="section-frame">
+          <header class="section-heading reveal">
+            <div>
+              <p class="section-kicker">[ IDENTITY / ABOUT ]</p>
+              <h2>关于我<span>.</span></h2>
+            </div>
+            <p class="section-heading__note">档案编号 SY-001<br />最后校准 2026.11</p>
+          </header>
+
+          <div class="profile-grid">
+            <div class="profile-visual reveal" data-cursor="PROFILE">
+              <canvas class="dot-title dot-title--profile" data-dot-text="ABOUT" aria-hidden="true"></canvas>
+              <div class="profile-spec">
+                <span>BASE</span><strong>SHANGHAI</strong>
+                <span>ROLE</span><strong>DESIGNER + DEV</strong>
+                <span>STATUS</span><strong class="accent-text">AVAILABLE</strong>
+              </div>
+            </div>
+
+            <div class="profile-copy">
+              <p class="profile-lead reveal">
+                我在<span>设计</span>与<span>代码</span>之间工作，<br />
+                把复杂的问题整理成清晰、有辨识度的体验。
+              </p>
+              <p class="profile-body reveal">
+                六年的产品与品牌经验，让我习惯从策略、视觉到前端实现完整推进一个想法。我喜欢有观点的排版、精确的动效，以及能够在细节里被感知的系统。
+              </p>
+              <div class="profile-stats reveal">
+                <div><strong>06</strong><span>年跨学科经验</span></div>
+                <div><strong>28</strong><span>个落地项目</span></div>
+                <div><strong>04</strong><span>个长期合作品牌</span></div>
+              </div>
+              <div class="profile-manifesto reveal">
+                <span>MANIFESTO / 01</span>
+                <p>好的界面不需要解释自己。它让信息自然抵达，让行动显得理所当然。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="edge-code" aria-hidden="true">IDENTITY.SYSTEM // VERIFIED_2026 // 00100110</div>
+      </section>
+
+      <section class="panel panel--skills" id="skills" data-theme="yellow" data-index="2">
+        <div class="section-index section-index--dark" aria-hidden="true">02</div>
+        <div class="section-frame">
+          <header class="section-heading section-heading--dark reveal">
+            <div>
+              <p class="section-kicker">[ CAPABILITY MATRIX ]</p>
+              <h2>核心能力<span>.</span></h2>
+            </div>
+            <p class="section-heading__note">跨职能协作<br />从 0 到 1 的交付能力</p>
+          </header>
+
+          <div class="skills-layout">
+            <div class="skills-list reveal">
+              <article class="skill-row" data-skill="01">
+                <span class="skill-row__num">01</span>
+                <div class="skill-row__title">
+                  <strong>界面设计</strong>
+                  <small>INTERFACE DESIGN</small>
+                </div>
+                <p>视觉系统、复杂产品界面、设计规范与可访问性。</p>
+                <span class="skill-row__value">94</span>
+                <i class="skill-row__arrow">↗</i>
+              </article>
+              <article class="skill-row" data-skill="02">
+                <span class="skill-row__num">02</span>
+                <div class="skill-row__title">
+                  <strong>创意开发</strong>
+                  <small>CREATIVE DEVELOPMENT</small>
+                </div>
+                <p>WebGL、Canvas、滚动叙事与高完成度前端动效。</p>
+                <span class="skill-row__value">89</span>
+                <i class="skill-row__arrow">↗</i>
+              </article>
+              <article class="skill-row" data-skill="03">
+                <span class="skill-row__num">03</span>
+                <div class="skill-row__title">
+                  <strong>产品思维</strong>
+                  <small>PRODUCT THINKING</small>
+                </div>
+                <p>需求拆解、信息架构、原型验证与体验度量。</p>
+                <span class="skill-row__value">87</span>
+                <i class="skill-row__arrow">↗</i>
+              </article>
+              <article class="skill-row" data-skill="04">
+                <span class="skill-row__num">04</span>
+                <div class="skill-row__title">
+                  <strong>品牌叙事</strong>
+                  <small>BRAND & MOTION</small>
+                </div>
+                <p>品牌世界观、线上线下延展与动态视觉语言。</p>
+                <span class="skill-row__value">91</span>
+                <i class="skill-row__arrow">↗</i>
+              </article>
+            </div>
+
+            <div class="capability-panel reveal" data-cursor="SCAN">
+              <div class="capability-panel__head">
+                <span>CAPABILITY SCAN</span>
+                <span>LIVE / 026</span>
+              </div>
+              <div class="radar">
+                <svg viewBox="0 0 360 360" role="img" aria-label="综合能力雷达图">
+                  <g fill="none" stroke="currentColor" opacity=".32">
+                    <circle cx="180" cy="180" r="148"></circle>
+                    <circle cx="180" cy="180" r="111"></circle>
+                    <circle cx="180" cy="180" r="74"></circle>
+                    <path d="M180 32V328M32 180H328M75 75L285 285M285 75L75 285"></path>
+                  </g>
+                  <path
+                    class="radar__shape"
+                    d="M180 49 283 151 250 285 113 294 61 173 135 98Z"
+                  ></path>
+                  <g fill="currentColor">
+                    <circle cx="180" cy="49" r="5"></circle>
+                    <circle cx="283" cy="151" r="5"></circle>
+                    <circle cx="250" cy="285" r="5"></circle>
+                    <circle cx="113" cy="294" r="5"></circle>
+                    <circle cx="61" cy="173" r="5"></circle>
+                    <circle cx="135" cy="98" r="5"></circle>
+                  </g>
+                  <line class="radar__sweep" x1="180" y1="180" x2="180" y2="32"></line>
+                </svg>
+                <div class="radar__core"><strong>90</strong><span>OVERALL</span></div>
+              </div>
+              <div class="capability-panel__legend">
+                <span>DESIGN</span><span>CODE</span><span>PRODUCT</span><span>MOTION</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="yellow-ticker" aria-hidden="true">
+          <span>STRATEGY</span><b>×</b><span>DESIGN</span><b>×</b><span>PROTOTYPE</span><b>×</b><span>SHIP</span>
+        </div>
+      </section>
+
+      <section class="panel panel--experience" id="experience" data-theme="night" data-index="3">
+        <div class="section-index" aria-hidden="true">03</div>
+        <div class="section-frame">
+          <header class="section-heading reveal">
+            <div>
+              <p class="section-kicker">[ TRAJECTORY / LOG ]</p>
+              <h2>工作轨迹<span>.</span></h2>
+            </div>
+            <p class="section-heading__note">每一次转向<br />都指向更完整的表达</p>
+          </header>
+
+          <div class="experience-grid">
+            <div class="experience-orbit reveal" data-cursor="ORBIT">
+              <div class="experience-orbit__rings">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="experience-orbit__crosshair"><i></i><i></i></div>
+              <div class="experience-orbit__year">26</div>
+              <span class="experience-orbit__node experience-orbit__node--a">2021</span>
+              <span class="experience-orbit__node experience-orbit__node--b">2023</span>
+              <span class="experience-orbit__node experience-orbit__node--c">2026</span>
+              <p>SIGNAL<br />TRAJECTORY</p>
+            </div>
+
+            <div class="experience-list">
+              <article class="experience-item reveal">
+                <span class="experience-item__year">2023 — NOW</span>
+                <div>
+                  <h3>独立设计师 / 创意开发</h3>
+                  <p>为科技、文化和生活方式团队打造品牌数字体验与产品界面。</p>
+                </div>
+                <span class="experience-item__no">03</span>
+              </article>
+              <article class="experience-item reveal">
+                <span class="experience-item__year">2021 — 2023</span>
+                <div>
+                  <h3>高级产品设计师</h3>
+                  <p>负责多端产品体验从策略到落地的完整设计流程，建立跨团队设计系统。</p>
+                </div>
+                <span class="experience-item__no">02</span>
+              </article>
+              <article class="experience-item reveal">
+                <span class="experience-item__year">2019 — 2021</span>
+                <div>
+                  <h3>视觉设计师</h3>
+                  <p>参与品牌视觉、数字营销与交互原型设计，开始探索代码驱动的视觉表达。</p>
+                </div>
+                <span class="experience-item__no">01</span>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="experience-footer">
+          <span>CAREER LOG / 2019—2026</span>
+          <span>KEEP MOVING <i>→</i></span>
+        </div>
+      </section>
+
+      <section class="panel panel--work" id="work" data-theme="paper" data-index="4">
+        <div class="section-index" aria-hidden="true">04</div>
+        <div class="section-frame section-frame--work">
+          <header class="section-heading reveal">
+            <div>
+              <p class="section-kicker">[ WRITING / NOTES ]</p>
+              <h2>精选文章<span>.</span></h2>
+            </div>
+            <p class="section-heading__note">观察 / 方法 / 实践<br />持续更新</p>
+          </header>
+
+          <div class="work-viewer">
+            <div class="work-copy reveal">
+              <div class="work-copy__meta">
+                <span id="project-count">01 / 03</span>
+                <span id="project-year">2026</span>
+              </div>
+              <p class="work-copy__category" id="project-category">DESIGN SYSTEM</p>
+              <h3 id="project-title">设计系统<br />不是组件清单</h3>
+              <p class="work-copy__summary" id="project-summary">
+                真正有效的设计系统，不止是按钮和组件，而是一套让团队持续做出一致决策的共同语言。
+              </p>
+              <div class="work-copy__tags" id="project-tags">
+                <span>SYSTEM</span><span>PRODUCT</span><span>METHOD</span>
+              </div>
+              <div class="work-copy__controls">
+                <button id="project-prev" type="button" aria-label="上一个项目">←</button>
+                <button id="project-next" type="button" aria-label="下一个项目">→</button>
+                <a href="#contact" data-nav="5">阅读全文 ↗</a>
+              </div>
+            </div>
+
+            <div class="work-visual reveal" data-cursor="OPEN">
+              <div class="work-visual__stack" id="project-stack">
+                <figure class="project-image project-image--matrix is-active" data-project="0">
+                  <span class="project-image__grid" aria-hidden="true"></span>
+                  <span class="project-image__number">01</span>
+                  <strong class="project-matrix-word">SYSTEM</strong>
+                  <span class="project-matrix-meta">DESIGN SYSTEM</span>
+                  <span class="project-matrix-scan" aria-hidden="true"></span>
+                  <figcaption>01 / DESIGN SYSTEMS</figcaption>
+                </figure>
+                <figure class="project-image project-image--matrix" data-project="1">
+                  <span class="project-image__grid" aria-hidden="true"></span>
+                  <span class="project-image__number">02</span>
+                  <strong class="project-matrix-word">MOTION</strong>
+                  <span class="project-matrix-meta">MOTION &amp; UX</span>
+                  <span class="project-matrix-scan" aria-hidden="true"></span>
+                  <figcaption>02 / MOTION PRACTICE</figcaption>
+                </figure>
+                <figure class="project-image project-image--matrix" data-project="2">
+                  <span class="project-image__grid" aria-hidden="true"></span>
+                  <span class="project-image__number">03</span>
+                  <strong class="project-matrix-word">METHOD</strong>
+                  <span class="project-matrix-meta">CREATIVE PRACTICE</span>
+                  <span class="project-matrix-scan" aria-hidden="true"></span>
+                  <figcaption>03 / PERSONAL PRACTICE</figcaption>
+                </figure>
+              </div>
+              <div class="work-visual__ticks" aria-hidden="true"></div>
+              <div class="work-visual__label" id="project-visual-label">01 / DESIGN SYSTEMS</div>
+              <span class="work-visual__corner work-visual__corner--a"></span>
+              <span class="work-visual__corner work-visual__corner--b"></span>
+            </div>
+          </div>
+
+          <div class="work-thumbs reveal" id="project-thumbs">
+            <button class="work-thumb is-active" type="button" data-project="0">
+              <span class="work-thumb__matrix">SYSTEM</span>
+              <span><b>01</b> 设计系统不是组件清单</span>
+            </button>
+            <button class="work-thumb" type="button" data-project="1">
+              <span class="work-thumb__matrix">MOTION</span>
+              <span><b>02</b> 让滚动成为叙事</span>
+            </button>
+            <button class="work-thumb" type="button" data-project="2">
+              <span class="work-thumb__matrix">METHOD</span>
+              <span><b>03</b> 建立个人表达系统</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--contact" id="contact" data-theme="yellow" data-index="5">
+        <div class="contact-grid" aria-hidden="true"></div>
+        <div class="contact-rail" aria-hidden="true">TRANSMISSION / OPEN CHANNEL / 00110011</div>
+        <div class="section-frame section-frame--contact">
+          <header class="contact-top reveal">
+            <span>[ CONTACT / 006 ]</span>
+            <span>END OF FILE</span>
+          </header>
+          <div class="contact-main">
+            <p class="contact-kicker reveal">有一个值得被认真实现的想法？</p>
+            <div class="contact-title-wrap reveal">
+              <canvas class="dot-title dot-title--contact" data-dot-text="MAKE" aria-hidden="true"></canvas>
+              <h2>LET'S<br /><span>MAKE</span><br />IT REAL.</h2>
+            </div>
+            <div class="contact-actions reveal">
+              <a class="contact-mail" href="mailto:hello@shenyan.design">
+                <span>HELLO@SHENYAN.DESIGN</span>
+                <i>↗</i>
+              </a>
+              <button class="copy-mail" id="copy-mail" type="button" data-copy="hello@shenyan.design">
+                复制邮箱
+              </button>
+            </div>
+          </div>
+          <footer class="contact-footer reveal">
+            <span>© 2026 SHEN YAN</span>
+            <div>
+              <a href="#home" data-nav="0">BEHANCE</a>
+              <a href="#home" data-nav="0">DRIBBBLE</a>
+              <a href="#home" data-nav="0">LINKEDIN</a>
+            </div>
+            <span>DESIGNED WITH INTENT</span>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <div class="section-hud" aria-hidden="true">
+      <span id="hud-current">01</span>
+      <i><b id="hud-progress"></b></i>
+      <span>06</span>
+    </div>
+
+    <div class="toast" id="toast" role="status">EMAIL COPIED</div>
+    <script src="./app.js"></script>
+  </body>
+</html>

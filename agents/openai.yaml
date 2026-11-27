@@ -1,0 +1,9 @@
+interface:
+  display_name: "Endfield UI"
+  short_description: "Industrial editorial interfaces with dot-matrix motion"
+  icon_small: "./assets/endfield-ui-mark.svg"
+  icon_large: "./assets/endfield-ui-mark.svg"
+  brand_color: "#FFF200"
+  default_prompt: "Use $endfield-ui to build an original industrial sci-fi editorial website with dot-matrix motion and directional page transitions."
+policy:
+  allow_implicit_invocation: true

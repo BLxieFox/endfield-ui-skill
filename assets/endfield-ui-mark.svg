@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Endfield UI geometric mark">
+  <rect width="256" height="256" fill="#111312"/>
+  <path d="M128 30 226 128 128 226 30 128Z" fill="none" stroke="#F3F0E6" stroke-width="6"/>
+  <path d="M128 52 204 128 128 204 52 128Z" fill="none" stroke="#FFF200" stroke-width="3" opacity=".55"/>
+  <path d="M128 64 155 91 128 118 101 91Z" fill="#FFF200"/>
+  <path d="M165 101 192 128 165 155 138 128Z" fill="#FFF200"/>
+  <path d="M128 138 155 165 128 192 101 165Z" fill="#FFF200"/>
+  <path d="M91 101 118 128 91 155 64 128Z" fill="#FFF200"/>
+  <circle cx="128" cy="128" r="9" fill="#111312"/>
+  <path d="M30 128H13M243 128h-17M128 30V13M128 243v-17" stroke="#F3F0E6" stroke-width="3"/>
+</svg>
