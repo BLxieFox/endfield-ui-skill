@@ -48,6 +48,8 @@ Use this before presenting an Endfield-inspired interface.
 ## Content/admin
 
 - [ ] One data source controls all repeated content.
+- [ ] Simplified Chinese copy uses consistent terminology and punctuation.
+- [ ] Mixed English labels have a clear technical or typographic role.
 - [ ] Save writes to persistent storage.
 - [ ] A failed save is visible to the operator.
 - [ ] Admin text is readable without browser zoom.

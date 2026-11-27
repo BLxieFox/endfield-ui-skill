@@ -1,5 +1,7 @@
 # Endfield UI Skill
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A Codex skill and original starter template for creating industrial sci-fi editorial websites with:
 
 - warm paper and dark HUD section alternation
@@ -38,6 +40,7 @@ references/
   motion-system.md
   implementation-playbook.md
   admin-ui.md
+  chinese-localization.md
   quality-checklist.md
 scripts/audit_ui.py
 assets/

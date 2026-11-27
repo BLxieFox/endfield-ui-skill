@@ -1,6 +1,6 @@
 ---
 name: endfield-ui
-description: Create original industrial sci-fi editorial web interfaces inspired by Endfield-style paper textures, HUD typography, dot-matrix graphics, and directional page transitions. Use for landing pages, portfolios, campaign sites, and matching content dashboards; not for copying proprietary game artwork or reproducing a live website pixel-for-pixel.
+description: Create original industrial sci-fi editorial web interfaces inspired by Endfield-style paper textures, HUD typography, dot-matrix graphics, and directional page transitions. Supports Simplified Chinese UI copy and documentation. Use for landing pages, portfolios, campaign sites, and matching content dashboards; not for copying proprietary game artwork or reproducing a live website pixel-for-pixel.
 metadata:
   short-description: Industrial editorial interfaces with dot-matrix motion
 ---
@@ -28,6 +28,7 @@ The finished interface should feel engineered rather than merely decorated:
 - For page transitions, loaders, point fields, or scroll behavior, read `references/motion-system.md`.
 - For architecture, responsive rules, canvas implementation, and quality checks, read `references/implementation-playbook.md`.
 - For a content dashboard or editor, read `references/admin-ui.md`.
+- For Simplified Chinese copy, typography, or bilingual labels, read `references/chinese-localization.md`.
 - Before delivery, use `references/quality-checklist.md` and run `scripts/audit_ui.py <project-dir>`.
 
 ## Core visual contract
@@ -41,6 +42,7 @@ Use these as a coherent system, not a checklist of random ornaments:
 - **Structure:** a fixed navigation rail, numbered sections, HUD labels, registration marks, clipped corners, and thin rules create the engineered frame.
 - **Texture:** halftone dots, dot-matrix words, diagonal hazard stripes, paper grain, and fine grids add depth. They must support composition rather than fill empty space.
 - **Imagery:** prefer original typography, abstract data systems, silhouettes, geometric constructions, or user-provided media. Avoid default stock-photo collages.
+- **Language:** when the user writes in Simplified Chinese, use Simplified Chinese for primary copy and reserve English for technical labels, version numbers, coordinates, and short display words.
 
 Read `references/visual-language.md` before choosing dimensions, palettes, or content patterns.
 
@@ -78,6 +80,7 @@ Replace sample names, article copy, colors, and coordinates. Keep the structural
 - Do not hide the only interactive affordance behind hover.
 - Do not ship remote images without a deliberate fallback or local replacement.
 - Do not introduce a framework or dependency unless it materially improves the requested result.
+- Use Simplified Chinese consistently when requested. Keep terminology, punctuation, date format, and mixed-language rules coherent across the site and its editor.
 
 ## Final acceptance
 

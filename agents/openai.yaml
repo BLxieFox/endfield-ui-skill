@@ -1,9 +1,9 @@
 interface:
-  display_name: "Endfield UI"
+  display_name: "Endfield UI / 终末地 UI"
   short_description: "Industrial editorial interfaces with dot-matrix motion"
   icon_small: "./assets/endfield-ui-mark.svg"
   icon_large: "./assets/endfield-ui-mark.svg"
   brand_color: "#FFF200"
-  default_prompt: "Use $endfield-ui to build an original industrial sci-fi editorial website with dot-matrix motion and directional page transitions."
+  default_prompt: "使用 $endfield-ui 创建一个原创的工业科幻编辑式网站，包含简体中文文案、点阵动效和方向性切页。"
 policy:
   allow_implicit_invocation: true
